@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.7",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.3.7/VOS_Setup_v1.3.7.exe",
-    "notes":  "• Nuotraukas galima ištrinti (✕ šalia nuotraukos)\n• Pelės ratukas slenka ir virš teksto ar laukelių\n• Užrašai atrodo kaip įprastas tekstas, bet juos galima pažymėti ir kopijuoti\n• Procesų sąraše dešiniuoju klavišu – „Keisti būseną“ (Pasyvuotojas, Gamybos vadovas)",
+    "version":  "1.3.8",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.3.8/VOS_Setup_v1.3.8.exe",
+    "notes":  "• Pataisytas netikėtas programos užsidarymas po ilgesnio darbo\n• Paprastesnis pakavimo termino įvedimas ir „Terminas visoms“\n• Viršvalandžiuose – pietų pertraukos laukelis\n• Kokybės kontrolėje / Pakavime sąrašas nebešoka į pradžią\n• Užsakymų filtras „Likutis ne \"0\"“",
     "mandatory":  false
 }
