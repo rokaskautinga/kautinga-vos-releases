@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.8",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.3.8/VOS_Setup_v1.3.8.exe",
-    "notes":  "• Pataisytas netikėtas programos užsidarymas po ilgesnio darbo\n• Paprastesnis pakavimo termino įvedimas ir „Terminas visoms“\n• Viršvalandžiuose – pietų pertraukos laukelis\n• Kokybės kontrolėje / Pakavime sąrašas nebešoka į pradžią\n• Užsakymų filtras „Likutis ne \"0\"“",
+    "version":  "1.3.9",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.3.9/VOS_Setup_v1.3.9.exe",
+    "notes":  "• Pakavime vėl veikia „Supakuota?“ ir „Išrašytas?“, sąrašas nebešoka į pradžią\n• „Terminas visoms“ mygtukas nebeuždengia „+ Detalė be užsakymo“",
     "mandatory":  false
 }
