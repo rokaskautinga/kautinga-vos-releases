@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.0",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.0/VOS_Setup_v1.4.0.exe",
-    "notes":  "• Naujas meniu „Brokas“: procesų brokas ir broko registras su nuotraukomis ir filtrais\n• Kainos koeficientas x3 užsakymo pozicijose\n• Užsakymų filtrai nebeuždengia kairinio meniu",
+    "version":  "1.4.1",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.1/VOS_Setup_v1.4.1.exe",
+    "notes":  "• Užsakymo statusas keičiasi automatiškai (Gauta / Vykdoma / Užbaigta)\n• Užsakymų sąrašas Gamybos vadovui ir Direktoriui\n• Direktoriui – Klientų statistika su diagramomis\n• Užklausų redagavimas ir trynimas, stulpelis „Aprašymas“",
     "mandatory":  false
 }
