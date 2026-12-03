@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.3",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.3/VOS_Setup_v1.4.3.exe",
-    "notes":  "• Darbuotojai: kaiščiavimas, mėnesių istorija, dokumentai\n• Administratorius apeina atlyginimų PIN\n• Pataisytas gamybos lapo spausdinimas\n• Užsakymuose galima keisti Gauta datą; brėžinio stulpelis renkantis detales",
+    "version":  "1.4.4",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.4/VOS_Setup_v1.4.4.exe",
+    "notes":  "• Nauja metalo klasė 2017A",
     "mandatory":  false
 }
