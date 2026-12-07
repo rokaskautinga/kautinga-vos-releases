@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.4",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.4/VOS_Setup_v1.4.4.exe",
-    "notes":  "• Nauja metalo klasė 2017A",
+    "version":  "1.4.5",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.5/VOS_Setup_v1.4.5.exe",
+    "notes":  "• Komentaras procesui bet kuriame etape (Gamybos vadovas, Direktorius) – mato visi darbuotojai\n• Anoduotojo „Istorija“: vonių parametrai, komentarai ir nuotraukos\n• Užklausos: aktyvios ir archyvas\n• Esc uždaro langus; uždarant procesą be pakavimo termino paklausiama\n• Nurašymo atšaukimas\n• Užsakymai: „Iš viso“ pagal likutį, filtras „Artėja terminas“, „Gauta“ data naujame užsakyme, subrangos nr. visoms pozicijoms\n• Paruošėjui – pakavimo termino stulpelis\n• Ctrl+C redaguojant langelį kopijuoja pažymėtą tekstą",
     "mandatory":  false
 }
