@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.5",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.5/VOS_Setup_v1.4.5.exe",
-    "notes":  "• Komentaras procesui bet kuriame etape (Gamybos vadovas, Direktorius) – mato visi darbuotojai\n• Anoduotojo „Istorija“: vonių parametrai, komentarai ir nuotraukos\n• Užklausos: aktyvios ir archyvas\n• Esc uždaro langus; uždarant procesą be pakavimo termino paklausiama\n• Nurašymo atšaukimas\n• Užsakymai: „Iš viso“ pagal likutį, filtras „Artėja terminas“, „Gauta“ data naujame užsakyme, subrangos nr. visoms pozicijoms\n• Paruošėjui – pakavimo termino stulpelis\n• Ctrl+C redaguojant langelį kopijuoja pažymėtą tekstą",
+    "version":  "1.4.6",
+    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.6/VOS_Setup_v1.4.6.exe",
+    "notes":  "• Užsakymo patvirtinimas klientui: peržiūra, PDF, spausdinimas, siuntimas iš sales@kautinga.lt\n• Važtaraščiai: nauja skiltis kairiajame meniu, kūrimas iš supakuotų pozicijų, PDF, spausdinimas, siuntimas klientui\n• Procesų paieška pagal detalės kodą ir subrangos nr.\n• Galima pasirinkti kelias nuotraukas vienu metu\n• Pataisytas nukirptas atnaujinimo lango tekstas",
     "mandatory":  false
 }
