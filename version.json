@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.6",
-    "url":  "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.6/VOS_Setup_v1.4.6.exe",
-    "notes":  "• Užsakymo patvirtinimas klientui: peržiūra, PDF, spausdinimas, siuntimas iš sales@kautinga.lt\n• Važtaraščiai: nauja skiltis kairiajame meniu, kūrimas iš supakuotų pozicijų, PDF, spausdinimas, siuntimas klientui\n• Procesų paieška pagal detalės kodą ir subrangos nr.\n• Galima pasirinkti kelias nuotraukas vienu metu\n• Pataisytas nukirptas atnaujinimo lango tekstas",
-    "mandatory":  false
+   "mandatory" : false,
+   "notes" : "• Kuriant procesą pozicijos nuspalvinamos pagal terminą (raudona – praėjo arba šiandien, geltona – liko iki 3 darbo dienų)\n• Pataisyta: perdarytas ir supakuotas brokas įskaitomas į pirminę poziciją – „Sąskaitos“ ir statistika rodo teisingą kiekį",
+   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.7/VOS_Setup_v1.4.7.exe",
+   "version" : "1.4.7"
 }
