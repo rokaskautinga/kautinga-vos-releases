@@ -1,6 +1,6 @@
 {
    "mandatory" : false,
-   "notes" : "• Kuriant procesą pozicijos nuspalvinamos pagal terminą (raudona – praėjo arba šiandien, geltona – liko iki 3 darbo dienų)\n• Pataisyta: perdarytas ir supakuotas brokas įskaitomas į pirminę poziciją – „Sąskaitos“ ir statistika rodo teisingą kiekį",
-   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.7/VOS_Setup_v1.4.7.exe",
-   "version" : "1.4.7"
+   "notes" : "• Važtaraščių numeracija VAZ (nuo 2027 m. – VAZ270101)\n• Važtaraščiai siunčiami iš no-reply@ pašto (Administratoriui reikia įvesti slaptažodį)\n• „Gauta, vnt.“ langelį galima palikti tuščią\n• Mažiau strigimų: laikmačiai, pokalbiai ir pranešimai atnaujinami fone",
+   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.8/VOS_Setup_v1.4.8.exe",
+   "version" : "1.4.8"
 }
