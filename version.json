@@ -1,6 +1,6 @@
 {
    "mandatory" : false,
-   "notes" : "• Važtaraščių numeracija VAZ (nuo 2027 m. – VAZ270101)\n• Važtaraščiai siunčiami iš no-reply@ pašto (Administratoriui reikia įvesti slaptažodį)\n• „Gauta, vnt.“ langelį galima palikti tuščią\n• Mažiau strigimų: laikmačiai, pokalbiai ir pranešimai atnaujinami fone",
-   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.8/VOS_Setup_v1.4.8.exe",
-   "version" : "1.4.8"
+   "notes" : "• Važtaraštis išrašomas tik skiltyje „Važtaraščiai“\n• Procesas užbaigiamas, kai supakuotos visos pozicijos\n• Važtaraštį galima išrašyti kitam klientui",
+   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.9/VOS_Setup_v1.4.9.exe",
+   "version" : "1.4.9"
 }
