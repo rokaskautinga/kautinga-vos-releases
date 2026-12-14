@@ -1,6 +1,6 @@
 {
    "mandatory" : false,
-   "notes" : "• Važtaraštis išrašomas tik skiltyje „Važtaraščiai“\n• Procesas užbaigiamas, kai supakuotos visos pozicijos\n• Važtaraštį galima išrašyti kitam klientui",
-   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.4.9/VOS_Setup_v1.4.9.exe",
-   "version" : "1.4.9"
+   "notes" : "• Važtaraščių redagavimas ir neišrašytų detalių sąrašas\n• Vario / žalvario pasyvacija eina per kokybės kontrolę ir pakavimą\n• Kokybės kontrolėje ir pakavime skirtukai „Anodavimas“ / „Pasyvacija“",
+   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.0/VOS_Setup_v1.5.0.exe",
+   "version" : "1.5.0"
 }
