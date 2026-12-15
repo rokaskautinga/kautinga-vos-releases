@@ -1,6 +1,6 @@
 {
-   "mandatory" : false,
-   "notes" : "• Važtaraščių redagavimas ir neišrašytų detalių sąrašas\n• Vario / žalvario pasyvacija eina per kokybės kontrolę ir pakavimą\n• Kokybės kontrolėje ir pakavime skirtukai „Anodavimas“ / „Pasyvacija“",
-   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.0/VOS_Setup_v1.5.0.exe",
-   "version" : "1.5.0"
+   "mandatory" : true,
+   "notes" : "• Istorija su nuotraukomis, komentarais ir proceso aktu; Procesų istorija vadovui\n• Važtaraštis: galima atiduoti tik dalį kiekio, likutis lieka kitam važtaraščiui\n• Ta pati pozicija iš kelių procesų važtaraštyje – viena eilutė",
+   "url" : "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.1/VOS_Setup_v1.5.1.exe",
+   "version" : "1.5.1"
 }
