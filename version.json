@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "mandatory": true,
-  "url": "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.3/VOS_Setup_v1.5.3.exe",
-  "notes": "• Naujas kairysis meniu (piktogramų juosta) Gamybos vadovo ir Direktoriaus languose\n• Užsakymai: skirtukas „Užbaigtos“\n• Išrašytos sąskaitos: filtrai, kelių sąskaitų spausdinimas, laiško ir monetos piktogramos\n• Varnelės lentelėse pakeičiamos vienu paspaudimu"
+  "url": "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.4/VOS_Setup_v1.5.4.exe",
+  "notes": "• Pakuotojo „Brokas“: sunaikintas (neperdaromas) detales galima nurašyti iškart\n• Važtaraštis: rankinė eilutė pildoma lentelėje ir ištrinama\n• Važtaraščio „Iš viso“ rodo sumą kartu su broku"
 }
