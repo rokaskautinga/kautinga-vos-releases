@@ -1,6 +1,6 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "mandatory": true,
-  "url": "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.4/VOS_Setup_v1.5.4.exe",
-  "notes": "• Pakuotojo „Brokas“: sunaikintas (neperdaromas) detales galima nurašyti iškart\n• Važtaraštis: rankinė eilutė pildoma lentelėje ir ištrinama\n• Važtaraščio „Iš viso“ rodo sumą kartu su broku"
+  "url": "https://github.com/rokaskautinga/kautinga-vos-releases/releases/download/v1.5.5/VOS_Setup_v1.5.5.exe",
+  "notes": "• Važtaraščių sąraše rodomas sąskaitos numeris\n• Sąskaitą galima išrašyti kitam klientui („Pakeisti pirkėją“)\n• Sąskaitos eilutę galima ištrinti mygtuku ✕"
 }
